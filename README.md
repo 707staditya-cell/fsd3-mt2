@@ -74,4 +74,4 @@ git push -u origin main
 5. Submit the verified GitHub repository URL in the quiz form as instructed.
 
 
-Render Link - http://localhost:5173/submit
+Render Link - https://fsd3-mt2-2-3imb.onrender.com
