@@ -18,7 +18,7 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
-      <footer>Aditya Gola · Roll No. 2500320100083 · CSE-12</footer>
+      <footer>Aditya Singh · Roll No. 2500320100100 · CSE-12</footer>
     </>
   );
 }
