@@ -72,3 +72,6 @@ git push -u origin main
 3. In Render, connect the repository as a Blueprint using render.yaml at its root. Supply MONGODB_URI privately and authorize the service's outbound IP addresses in Atlas. The service uses Render's PORT and serves both parts on one origin.
 4. Check the deployed /api/dashboard and repeat the UI verification. This lab has no login or role controls. Anyone with access can read, modify and delete complaints. Use fictitious data only for a public demonstration.
 5. Submit the verified GitHub repository URL in the quiz form as instructed.
+
+
+Render Link - http://localhost:5173/submit
